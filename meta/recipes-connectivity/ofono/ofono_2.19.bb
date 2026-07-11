@@ -44,4 +44,4 @@ RDEPENDS:${PN}-tests = "\
     ${@'python3-pygobject' if d.getBool('GI_DATA_ENABLED') else ''} \
 "
 
-RRECOMMENDS:${PN} += "kernel-module-tun mobile-broadband-provider-info"
+RRECOMMENDS:${PN} += "${KERNEL_PACKAGE_NAME}-module-tun mobile-broadband-provider-info"
